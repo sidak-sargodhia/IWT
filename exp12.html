@@ -1,0 +1,229 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+  <meta charset="UTF-8"> 
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <title>Student Profile</title> 
+
+ 
+
+  <style> 
+
+    /* Element selector */ 
+
+    body { 
+
+      background-color: #f2f6f8; 
+
+      color: #263238; 
+
+      font-family: Arial, sans-serif; 
+
+    } 
+
+ 
+
+    h2 { 
+
+      color: #245a73; 
+
+    } 
+
+ 
+
+    /* Class selector */ 
+
+    .profile { 
+
+      max-width: 600px; 
+
+      margin: 30px auto; 
+
+      padding: 24px; 
+
+      background-color: white; 
+
+      border: 1px solid #d5e0e5; 
+
+      border-radius: 10px; 
+
+    } 
+
+ 
+
+    /* ID selector */ 
+
+    #name { 
+
+      color: #5b4bb7; 
+
+    } 
+
+ 
+
+    /* Attribute selector */ 
+
+    a[data-type="email"] { 
+
+      color: #087f72; 
+
+    } 
+
+ 
+
+    /* Combined selector */ 
+
+    .profile p { 
+
+      line-height: 1.6; 
+
+    } 
+
+ 
+
+    /* Specificity: ID selector #winner overrides .highlight */ 
+
+    .highlight { 
+
+      color: orange; 
+
+    } 
+
+ 
+
+    #winner { 
+
+      color: green; 
+
+    } 
+
+ 
+
+    /* Inheritance: child text inherits teal color */ 
+
+    .inherit-demo { 
+
+      color: teal; 
+
+    } 
+
+ 
+
+    /* Example style for a paragraph */ 
+
+    .external-demo { 
+
+      padding: 10px; 
+
+      background-color: #eef3ff; 
+
+    } 
+
+  </style> 
+
+</head> 
+
+ 
+
+<body> 
+
+  <main class="profile"> 
+
+    <h1 id="name">Student Profile</h1> 
+
+ 
+
+    <h2>About Me</h2> 
+
+    <p><strong>Name:</strong> Sidak</p> 
+
+    <p><strong>Course:</strong> Computer Science</p> 
+
+    <p><strong>Year:</strong> First Year</p> 
+
+    <p> 
+
+      <a href="mailto sidakleen0990.becse26@chitkara.edu.in" data-type="email"> 
+
+        sidakleen0990.becse26@chitkara.edu.in 
+
+      </a> 
+
+    </p> 
+
+ 
+
+    <h2>CSS Selector Examples</h2> 
+
+    <ul> 
+
+      <li><strong>Element:</strong> <code>h2</code> styles all h2 headings.</li> 
+
+      <li><strong>Class:</strong> <code>.profile</code> selects elements with that class.</li> 
+
+      <li><strong>ID:</strong> <code>#name</code> selects the element with that ID.</li> 
+
+      <li><strong>Attribute:</strong> <code>a[data-type="email"]</code> selects the email link.</li> 
+
+      <li><strong>Combined:</strong> <code>.profile p</code> selects paragraphs inside the profile.</li> 
+
+    </ul> 
+
+ 
+
+    <h2>Specificity</h2> 
+
+    <p class="highlight" id="winner"> 
+
+      This text is green because the ID selector wins over the class selector. 
+
+    </p> 
+
+ 
+
+    <h2>Inheritance</h2> 
+
+    <div class="inherit-demo"> 
+
+      This parent text is teal. 
+
+      <p>The paragraph inherits the teal color from its parent.</p> 
+
+    </div> 
+
+ 
+
+    <p class="external-demo"> 
+
+      This paragraph is styled by a CSS class inside the style tag. 
+
+    </p> 
+
+ 
+
+    <p style="color: purple;"> 
+
+      This paragraph uses inline CSS. 
+
+    </p> 
+
+  </main> 
+
+</body> 
+
+</html> 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 

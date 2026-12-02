@@ -1,0 +1,615 @@
+<!doctype html> 
+
+<html lang="en"> 
+
+<head> 
+
+  <meta charset="utf-8"> 
+
+  <meta name="viewport" content="width=device-width, initial-scale=1"> 
+
+  <meta name="description" content="A visual guide to inline, internal, and external CSS."> 
+
+  <title>CSS in Three Layers</title> 
+
+  <link rel="stylesheet" href="styles.css"> 
+
+ 
+
+  <style> 
+
+    /* Internal CSS */ 
+
+    .intro { 
+
+      max-width: 650px; 
+
+      color: #526078; 
+
+      font-size: 1.08rem; 
+
+      line-height: 1.7; 
+
+    } 
+
+ 
+
+    #selector-demo { 
+
+      border-top: 1px solid #e1e7f0; 
+
+      margin-top: 2.5rem; 
+
+      padding-top: 2rem; 
+
+    } 
+
+ 
+
+    .selector-list li::marker { 
+
+      color: #6d5ce8; 
+
+    } 
+
+ 
+
+    .selector-list strong { 
+
+      color: #28234d; 
+
+    } 
+
+  </style> 
+
+</head> 
+
+ 
+
+<body> 
+
+  <header class="site-header"> 
+
+    <a class="wordmark" href="#top" aria-label="CSS in Three Layers home"> 
+
+      <span class="wordmark-mark" aria-hidden="true">{ }</span> 
+
+      <span>CSS<span class="wordmark-light"> / basics</span></span> 
+
+    </a> 
+
+    <span class="header-note">A visual field guide</span> 
+
+  </header> 
+
+ 
+
+  <main id="top" class="page-shell"> 
+
+    <section class="hero" aria-labelledby="page-title"> 
+
+      <p class="eyebrow"><span class="eyebrow-line"></span> THE STYLING TOOLKIT</p> 
+
+      <h1 id="page-title">CSS in <span>three layers.</span></h1> 
+
+      <p class="intro"> 
+
+        CSS turns plain HTML into a designed experience. Explore three ways to add 
+
+        styles, then see selectors, color, units, typography, and text styling at work. 
+
+      </p> 
+
+      <div class="hero-meta"> 
+
+        <span class="meta-dot"></span> 
+
+        <span>ONE PAGE · THREE APPROACHES</span> 
+
+      </div> 
+
+    </section> 
+
+ 
+
+    <section class="layers" aria-label="Three ways to apply CSS"> 
+
+      <article class="layer-card"> 
+
+        <div class="card-topline"> 
+
+          <span class="layer-number">01</span> 
+
+          <span class="layer-tag">HTML ELEMENT</span> 
+
+        </div> 
+
+        <h2>Inline CSS</h2> 
+
+        <p class="card-copy"> 
+
+          A style written right on an element. Useful for a one-off adjustment. 
+
+        </p> 
+
+        <div class="example-box inline-example"> 
+
+          <span class="example-label">LIVE EXAMPLE</span> 
+
+          <p style="color: #5b4be0; font-weight: 700; margin: 0;"> 
+
+            This sentence uses inline CSS. 
+
+          </p> 
+
+        </div> 
+
+        <code class="code-sample">style="color: #5b4be0"</code> 
+
+      </article> 
+
+ 
+
+      <article class="layer-card"> 
+
+        <div class="card-topline"> 
+
+          <span class="layer-number">02</span> 
+
+          <span class="layer-tag">&lt;STYLE&gt; BLOCK</span> 
+
+        </div> 
+
+        <h2>Internal CSS</h2> 
+
+        <p class="card-copy"> 
+
+          Rules inside the page’s <code>&lt;style&gt;</code> element. Great for a single page. 
+
+        </p> 
+
+        <div class="example-box internal-example"> 
+
+          <span class="example-label">LIVE EXAMPLE</span> 
+
+          <p class="internal-live">This sentence uses an internal class selector.</p> 
+
+        </div> 
+
+        <code class="code-sample">.internal-live { color: #087f72; }</code> 
+
+      </article> 
+
+ 
+
+      <article class="layer-card"> 
+
+        <div class="card-topline"> 
+
+          <span class="layer-number">03</span> 
+
+          <span class="layer-tag">SEPARATE FILE</span> 
+
+        </div> 
+
+        <h2>External CSS</h2> 
+
+        <p class="card-copy"> 
+
+          Rules in a separate file, linked in the page’s <code>&lt;head&gt;</code>. 
+
+          Reusable across pages. 
+
+        </p> 
+
+        <div class="example-box external-example"> 
+
+          <span class="example-label">LIVE EXAMPLE</span> 
+
+          <p class="external-live">This sentence is styled from styles.css.</p> 
+
+        </div> 
+
+        <code class="code-sample">&lt;link rel="stylesheet" href="styles.css"&gt;</code> 
+
+      </article> 
+
+    </section> 
+
+ 
+
+    <section id="selector-demo" class="concepts" aria-labelledby="concept-title"> 
+
+      <div class="concept-heading"> 
+
+        <div> 
+
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE BUILDING BLOCKS</p> 
+
+          <h2 id="concept-title">Small rules, big impact.</h2> 
+
+        </div> 
+
+        <p class="concept-intro"> 
+
+          A few CSS fundamentals shape how every page looks and reads. 
+
+        </p> 
+
+      </div> 
+
+ 
+
+      <div class="concept-grid"> 
+
+        <article class="concept-card"> 
+
+          <span class="concept-index">A / SELECTORS</span> 
+
+          <h3>Choose what to style</h3> 
+
+          <ul class="selector-list"> 
+
+            <li><strong>Element:</strong> <code>h1</code> selects every heading.</li> 
+
+            <li><strong>Class:</strong> <code>.card</code> selects matching elements.</li> 
+
+            <li><strong>ID:</strong> <code>#top</code> selects one unique element.</li> 
+
+          </ul> 
+
+        </article> 
+
+ 
+
+        <article class="concept-card color-card"> 
+
+          <span class="concept-index">B / COLOR</span> 
+
+          <h3>Set a clear mood</h3> 
+
+          <div class="swatches" aria-label="Color examples"> 
+
+            <span class="swatch swatch-purple" title="Purple"></span> 
+
+            <span class="swatch swatch-teal" title="Teal"></span> 
+
+            <span class="swatch swatch-ink" title="Ink"></span> 
+
+            <span class="swatch swatch-paper" title="Paper"></span> 
+
+          </div> 
+
+          <p>Colors can use names, hex codes, RGB, or HSL values.</p> 
+
+          <code>color: #5b4be0;</code> 
+
+        </article> 
+
+ 
+
+        <article class="concept-card"> 
+
+          <span class="concept-index">C / UNITS</span> 
+
+          <h3>Size with purpose</h3> 
+
+          <div class="unit-row"> 
+
+            <code>16px</code><span class="unit-bar px-bar"></span><span>fixed pixels</span> 
+
+          </div> 
+
+          <div class="unit-row"> 
+
+            <code>1.2rem</code><span class="unit-bar rem-bar"></span> 
+
+            <span>relative to root text</span> 
+
+          </div> 
+
+          <div class="unit-row"> 
+
+            <code>80%</code><span class="unit-bar pct-bar"></span> 
+
+            <span>relative to parent</span> 
+
+          </div> 
+
+        </article> 
+
+ 
+
+        <article class="concept-card type-card"> 
+
+          <span class="concept-index">D / TYPE &amp; TEXT</span> 
+
+          <h3>Make words work</h3> 
+
+          <p class="type-sample">Readable by design.</p> 
+
+          <p class="type-caption"> 
+
+            font-family · font-size · font-weight · line-height 
+
+          </p> 
+
+          <p class="text-style-demo"> 
+
+            <strong>Bold</strong> adds emphasis. 
+
+            <em>Italic</em> shifts tone. 
+
+            <span>Underline</span> draws a line. 
+
+          </p> 
+
+        </article> 
+
+      </div> 
+
+    </section> 
+
+ 
+
+    <aside class="cascade-note"> 
+
+      <span class="cascade-icon" aria-hidden="true">↗</span> 
+
+      <p> 
+
+        <strong>Remember the cascade.</strong> When rules conflict, the browser 
+
+        considers importance, specificity, and source order. Inline styles often win, 
+
+        so use them sparingly. 
+
+      </p> 
+
+    </aside> 
+
+  </main> 
+
+ 
+
+  <footer class="site-footer"> 
+
+    <span>CSS IN THREE LAYERS</span> 
+
+    <span>Keep experimenting <span aria-hidden="true">✳</span></span> 
+
+  </footer> 
+
+</body> 
+
+</html> 
+
+/* EXTERNAL CSS: shared page-wide styles */ 
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap'); 
+
+ 
+
+:root { 
+
+  color-scheme: light; 
+
+  --ink: #24223a; 
+
+  --muted: #77778e; 
+
+  --purple: #5b4be0; 
+
+  --teal: #087f72; 
+
+  --paper: #f6f7fb; 
+
+  --line: #e7e8f0; 
+
+  --mono: 'DM Mono', 'Courier New', monospace; 
+
+  --sans: 'DM Sans', Arial, sans-serif; 
+
+  --display: 'Manrope', 'DM Sans', Arial, sans-serif; 
+
+} 
+
+ 
+
+* { box-sizing: border-box; } 
+
+ 
+
+html { scroll-behavior: smooth; } 
+
+ 
+
+body { 
+
+  margin: 0; 
+
+  background: var(--paper); 
+
+  color: var(--ink); 
+
+  font-family: var(--sans); 
+
+  font-size: 16px; 
+
+  -webkit-font-smoothing: antialiased; 
+
+} 
+
+ 
+
+.site-header { 
+
+  height: 76px; 
+
+  padding: 0 7.2%; 
+
+  display: flex; 
+
+  align-items: center; 
+
+  justify-content: space-between; 
+
+  border-bottom: 1px solid #e9eaf1; 
+
+  background: rgba(255,255,255,.78); 
+
+} 
+
+.wordmark { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: .94rem; font-weight: 700; letter-spacing: -.03em; } 
+
+.wordmark-mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; background: #eeebff; color: var(--purple); font-family: var(--mono); font-size: .85rem; } 
+
+.wordmark-light { color: #8b8a9e; font-weight: 500; } 
+
+.header-note { color: var(--muted); font-size: .76rem; letter-spacing: .04em; } 
+
+ 
+
+.page-shell { width: min(1120px, 86%); margin: 0 auto; } 
+
+.hero { padding: 82px 0 43px; } 
+
+.eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 19px; color: #8a879f; font-family: var(--mono); font-size: .68rem; letter-spacing: .1em; } 
+
+.eyebrow-line { width: 22px; height: 1px; background: var(--purple); } 
+
+h1, h2, h3, p { margin-top: 0; } 
+
+h1 { margin-bottom: 18px; font-family: var(--display); font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1.06; letter-spacing: -.065em; font-weight: 800; } 
+
+h1 span { color: var(--purple); } 
+
+.hero-meta { display: flex; align-items: center; gap: 9px; margin-top: 26px; color: #9998aa; font-family: var(--mono); font-size: .64rem; letter-spacing: .08em; } 
+
+.meta-dot { width: 6px; height: 6px; border-radius: 50%; background: #39b39b; box-shadow: 0 0 0 4px #e2f5f0; } 
+
+ 
+
+.layers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; } 
+
+.layer-card { min-width: 0; padding: 24px 23px 22px; border: 1px solid var(--line); border-radius: 13px; background: #fff; box-shadow: 0 5px 18px rgba(34,31,72,.025); } 
+
+.card-topline { display: flex; justify-content: space-between; align-items: center; margin-bottom: 21px; } 
+
+.layer-number { color: var(--purple); font-family: var(--mono); font-size: .76rem; } 
+
+.layer-tag { color: #a1a0b1; font-family: var(--mono); font-size: .57rem; letter-spacing: .07em; } 
+
+.layer-card h2 { margin-bottom: 8px; font-family: var(--display); font-size: 1.2rem; letter-spacing: -.04em; } 
+
+.card-copy { min-height: 48px; margin-bottom: 19px; color: #77778e; font-size: .82rem; line-height: 1.6; } 
+
+.card-copy code, code { font-family: var(--mono); font-size: .87em; } 
+
+.example-box { min-height: 104px; padding: 15px 14px; border-radius: 8px; } 
+
+.inline-example { background: #f2f0ff; } 
+
+.internal-example { background: #edf8f5; } 
+
+.external-example { background: #fff5e9; } 
+
+.example-label { display: block; margin-bottom: 14px; color: #9693aa; font-family: var(--mono); font-size: .55rem; letter-spacing: .1em; } 
+
+.internal-live { margin: 0; color: var(--teal); font-weight: 700; } 
+
+.external-live { margin: 0; color: #b66a19; font-weight: 700; } 
+
+.code-sample { display: inline-block; max-width: 100%; margin-top: 15px; overflow-wrap: anywhere; color: #77758d; font-size: .65rem; } 
+
+ 
+
+.concepts { padding: 72px 0 0; } 
+
+.concept-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 25px; } 
+
+.concept-heading .eyebrow { margin-bottom: 13px; } 
+
+.concept-heading h2 { margin-bottom: 0; font-family: var(--display); font-size: clamp(1.7rem, 3vw, 2.25rem); letter-spacing: -.055em; } 
+
+.concept-intro { max-width: 300px; margin-bottom: 4px; color: #77778e; font-size: .83rem; line-height: 1.6; } 
+
+.concept-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; } 
+
+.concept-card { min-height: 205px; padding: 23px 24px; border: 1px solid var(--line); border-radius: 12px; background: #fff; } 
+
+.concept-index { display: block; margin-bottom: 15px; color: #a19fb2; font-family: var(--mono); font-size: .59rem; letter-spacing: .08em; } 
+
+.concept-card h3 { margin-bottom: 13px; font-family: var(--display); font-size: 1rem; letter-spacing: -.025em; } 
+
+.selector-list { display: grid; gap: 8px; margin: 0; padding-left: 18px; color: #727187; font-size: .76rem; line-height: 1.5; } 
+
+.selector-list code, .color-card code, .unit-row code { color: #5548bf; font-size: .72rem; } 
+
+.swatches { display: flex; gap: 8px; margin: 15px 0 12px; } 
+
+.swatch { width: 25px; height: 25px; border: 1px solid rgba(29,25,61,.08); border-radius: 7px; } 
+
+.swatch-purple { background: #5b4be0; }.swatch-teal { background: #087f72; }.swatch-ink { background: #24223a; }.swatch-paper { background: #f6f7fb; } 
+
+.color-card p { margin-bottom: 7px; color: #77778e; font-size: .73rem; } 
+
+.color-card p { margin-bottom: 7px; color: #77778e; font-size: .73rem; } 
+
+.unit-row { display: grid; grid-template-columns: 58px 60px 1fr; align-items: center; gap: 8px; margin: 11px 0; color: #88879b; font-size: .68rem; } 
+
+.unit-bar { display: block; height: 5px; border-radius: 5px; background: #d8d4ff; } 
+
+.px-bar { width: 30px; }.rem-bar { width: 48px; background: #a9ded4; }.pct-bar { width: 58px; background: #f2d6ab; } 
+
+.type-sample { margin-bottom: 2px; font-family: var(--display); font-size: 1.45rem; font-weight: 800; letter-spacing: -.05em; } 
+
+.type-caption { margin-bottom: 15px; color: #9998aa; font-family: var(--mono); font-size: .58rem; } 
+
+.text-style-demo { margin-bottom: 0; color: #77778e; font-size: .76rem; line-height: 1.6; } 
+
+.text-style-demo strong { color: #312c54; }.text-style-demo em { color: var(--teal); }.text-style-demo span { text-decoration: underline; text-decoration-color: var(--purple); text-underline-offset: 3px; } 
+
+.cascade-note { display: flex; align-items: center; gap: 14px; margin: 22px 0 64px; padding: 16px 19px; border: 1px solid #e8e4ff; border-radius: 10px; background: #f0efff; } 
+
+.cascade-icon { display: grid; flex: 0 0 28px; place-items: center; width: 28px; height: 28px; border-radius: 8px; background: #e1ddff; color: var(--purple); font-size: 1.1rem; } 
+
+.cascade-note p { margin: 0; color: #77738f; font-size: .75rem; line-height: 1.6; }.cascade-note strong { color: #3e376e; } 
+
+.site-footer { display: flex; justify-content: space-between; padding: 22px 7.2%; border-top: 1px solid #e9eaf1; color: #a09fb0; font-family: var(--mono); font-size: .59rem; letter-spacing: .07em; } 
+
+.site-footer span:last-child span { color: var(--purple); font-size: .8rem; } 
+
+@media (max-width: 760px) { 
+
+  .site-header { height: 65px; padding: 0 6%; } 
+
+  .page-shell { width: 88%; } 
+
+  .hero { padding-top: 59px; } 
+
+  .layers { grid-template-columns: 1fr; } 
+
+  .layer-card { padding: 22px; } 
+
+  .card-copy { min-height: 0; } 
+
+  .concept-heading { align-items: start; flex-direction: column; gap: 12px; } 
+
+  .concept-grid { grid-template-columns: 1fr; } 
+
+  .concept-card { min-height: 0; } 
+
+  .cascade-note { margin-bottom: 45px; } 
+
+  .site-footer { padding: 19px 6%; } 
+
+} 
+
+ 
+
+@media (prefers-reduced-motion: reduce) { 
+
+  html { scroll-behavior: auto; } 
+
+} 
